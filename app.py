@@ -25,7 +25,7 @@ from transformers import (
 )
 
 PATCH_VERSION: str = "Patch v2.0 - Streamlit Web-Attack Classifier"
-HF_MODEL_ID = "BudhraniM/best_web_attack_model_v2"
+HF_MODEL_ID = "BudhraniM/web-attack-detection-model"
 
 MAX_INPUT_CHARS: int = 4000
 MAX_SEQ_LENGTH: int = 256
