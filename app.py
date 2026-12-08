@@ -25,6 +25,7 @@ from transformers import (
 )
 
 PATCH_VERSION: str = "Patch v2.0 - Streamlit Web-Attack Classifier"
+STUDENT_ID: str = "21318802"
 HF_MODEL_ID = "BudhraniM/web-attack-detection-model"
 
 MAX_INPUT_CHARS: int = 4000
@@ -181,6 +182,7 @@ def main() -> None:
     st.set_page_config(page_title="Web-Attack Detection Classifier", layout="centered")
 
     st.title("Web-Attack Request & Log Classifier")
+    st.markdown(f"**Student ID:** `{STUDENT_ID}`")
     st.warning(
         "Notice: This application is a teaching prototype for coursework demonstration only "
         "and is not a production security control."
