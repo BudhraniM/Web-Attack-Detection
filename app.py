@@ -25,8 +25,6 @@ from transformers import (
 )
 
 PATCH_VERSION: str = "Patch v2.0 - Streamlit Web-Attack Classifier"
-STUDENT_ID: str = "YOUR_STUDENT_ID"  # <-- REPLACE THIS
-HF_MODEL_ID: str = "YOUR_HF_USERNAME/YOUR_MODEL_REPO"  # <-- REPLACE THIS
 
 MAX_INPUT_CHARS: int = 4000
 MAX_SEQ_LENGTH: int = 256
@@ -182,7 +180,6 @@ def main() -> None:
     st.set_page_config(page_title="Web-Attack Detection Classifier", layout="centered")
 
     st.title("Web-Attack Request & Log Classifier")
-    st.markdown(f"**Student ID:** `{STUDENT_ID}` | **Model:** `{HF_MODEL_ID}`")
     st.warning(
         "Notice: This application is a teaching prototype for coursework demonstration only "
         "and is not a production security control."
